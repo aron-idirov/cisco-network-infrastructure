@@ -37,7 +37,7 @@ The physical infrastructure design includes:
 - Equipment and materials specification
 - Review of applicable GOST standards
 
-![Floor Plan](screenshots/floor-plan.png)
+![Floor Plan](screenshots/floor-plan.PNG)
 
 ## Network Topology
 
@@ -54,7 +54,7 @@ The network uses a hybrid architecture:
 The Packet Tracer simulation uses representative end devices
 rather than all 250 planned endpoints.
 
-![Network Topology](screenshots/network-topology.png)
+![Network Topology](screenshots/network-topology.PNG)
 
 ## Implemented Technologies
 
