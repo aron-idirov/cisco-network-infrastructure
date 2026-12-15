@@ -38,6 +38,12 @@ communication protocols.
 3. Open the project in Cisco Packet Tracer.
 4. Explore the network topology and device configurations.
 5. Test network connectivity.
+   
+## Documentation
+
+The full project report is available in Russian.
+
+[Project Report (PDF, Russian)](docs/project-report-ru.pdf)
 
 ## Author
 
