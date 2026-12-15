@@ -14,7 +14,7 @@ communication protocols.
 
 ## Network Topology
 
-![Network Topology](screenshots/network-topology.png)
+![Network Topology](screenshots/network-topology.PNG)
 
 ## Key Competencies
 
